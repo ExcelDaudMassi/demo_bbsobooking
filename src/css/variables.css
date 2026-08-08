@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    /* PRD Palette Colors */
+    --primary: #2563EB;
+    --secondary: #4F46E5;
+    --bg: #F8FAFC;
+    --bg-dark: #0F172A;
+    --border: #E2E8F0;
+    --text: #334155;
+    --muted: #64748B;
+
+    /* Additional Premium System Variables */
+    --accent-gradient: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    --accent-glow: rgba(37, 99, 235, 0.15);
+
+    /* Status Colors for Simulated Mockups */
+    --green: #10B981;
+    --green-bg: rgba(16, 185, 129, 0.1);
+    --yellow: #F59E0B;
+    --yellow-bg: rgba(245, 158, 11, 0.1);
+    --red: #EF4444;
+
+    /* Typography System */
+    --sans: 'Poppins', system-ui, -apple-system, sans-serif;
+    --heading: 'Poppins', system-ui, -apple-system, sans-serif;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.05), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+    --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.07), 0 4px 6px -4px rgba(15, 23, 42, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.05);
+
+    /* Borders */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+
+    /* Sticky Navbar height offset */
+    --nav-height: 80px;
+
+    /* Baseline Configurations */
+    font: 16px/1.6 var(--sans);
+    color: var(--text);
+    background-color: var(--bg);
+    scroll-behavior: smooth;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}

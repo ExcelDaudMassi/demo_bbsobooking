@@ -1,0 +1,80 @@
+export const courses = [
+    {
+        id: 'tech-1',
+        title: 'Modern Fullstack Web Development',
+        category: 'Coding',
+        instructor: 'Daud Kristianto',
+        duration: '48 Hours',
+        price: 1290000,
+        rating: 4.9,
+        difficulty: 'Intermediate',
+        description: 'Master frontend & backend with React, Node.js, and modern DB systems. Build production-ready scalable web architectures.',
+        topics: ['React & Next.js', 'NodeJS & Express', 'MongoDB & postgreSQL', 'Docker & CI/CD'],
+        emoji: '💻'
+    },
+    {
+        id: 'design-1',
+        title: 'Premium UI/UX Design Boot Camp',
+        category: 'Design',
+        instructor: 'Sarah Jenkins',
+        duration: '36 Hours',
+        price: 890000,
+        rating: 4.8,
+        difficulty: 'Beginner',
+        description: 'Learn user research, wireframing, high-fidelity prototypes in Figma, and design systems for mobile and web systems.',
+        topics: ['Figma Mastery', 'User Research', 'Design Systems', 'Micro-interactions'],
+        emoji: '🎨'
+    },
+    {
+        id: 'mkt-1',
+        title: 'Growth Marketing & AI Integration',
+        category: 'Marketing',
+        instructor: 'Adrian Chen',
+        duration: '24 Hours',
+        price: 650000,
+        rating: 4.7,
+        difficulty: 'Beginner',
+        description: 'Leverage generative AI tools for content marketing, SEO automation, copy generation, and data-driven ad optimizations.',
+        topics: ['SEO Automation', 'AI Copywriting', 'Google/Meta Ads', 'Funnel Analytics'],
+        emoji: '🚀'
+    },
+    {
+        id: 'biz-1',
+        title: 'Agile Product Management',
+        category: 'Business',
+        instructor: 'Marcus Aurel',
+        duration: '30 Hours',
+        price: 950000,
+        rating: 4.9,
+        difficulty: 'Advanced',
+        description: 'Bridge the gap between business, technology, and UX. Execute agile sprints, define vision, and launch successful software products.',
+        topics: ['Agile Sprints', 'Product Strategy', 'Roadmapping', 'Stakeholder Management'],
+        emoji: '📈'
+    },
+    {
+        id: 'tech-2',
+        title: 'Python for Data Science & Machine Learning',
+        category: 'Coding',
+        instructor: 'Dr. Emily Watson',
+        duration: '40 Hours',
+        price: 1100000,
+        rating: 4.8,
+        difficulty: 'Intermediate',
+        description: 'Harness Python to analyze data, build predictive neural networks, and deploy machine learning models using Scikit-Learn and PyTorch.',
+        topics: ['Pandas & NumPy', 'Supervised Learning', 'Neural Networks', 'Model Deployment'],
+        emoji: '📊'
+    },
+    {
+        id: 'design-2',
+        title: 'Brand Styling & Visual Identity',
+        category: 'Design',
+        instructor: 'Elena Rostova',
+        duration: '18 Hours',
+        price: 520000,
+        rating: 4.6,
+        difficulty: 'Beginner',
+        description: 'Understand color psychology, typography hierarchy, logo anatomy, and build complete brand guidelines for luxury products.',
+        topics: ['Brand Strategy', 'Logo Creation', 'Color Theory', 'Adobe Illustrator'],
+        emoji: '✨'
+    }
+];
