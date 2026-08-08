@@ -1,0 +1,27 @@
+======================================================================
+ PETUNJUK MENAMBAHKAN FOTO KE WEB GALERI
+======================================================================
+
+1. Masukkan file foto/screenshot Anda ke dalam folder ini:
+   public/images/gallery/
+
+   Contoh file yang bisa Anda taruh di sini:
+   - foto1.png
+   - foto2.jpg
+   - dashboard.png
+   - calendar.png
+
+2. Untuk mengatur Judul & Deskripsi foto agar tampil rapi di Web:
+   Buka file: src/data/galleryData.js
+   
+   Ubah atau tambahkan entri berikut:
+   {
+     id: 'gallery-3',
+     filename: 'foto_baru.png',  <-- Nama file foto yang ada di folder ini
+     title: 'Judul Foto Anda',
+     description: 'Deskripsi singkat mengenai foto ini.',
+     category: 'Kategori'
+   }
+
+3. Selesai! Web akan otomatis menampilkan foto tersebut secara langsung.
+======================================================================
