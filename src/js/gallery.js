@@ -14,7 +14,8 @@ export function initGallery() {
 
 function renderGallery(container) {
   container.innerHTML = galleryItems.map(item => {
-    const imagePath = `/images/gallery/${item.filename}`;
+    const base = import.meta.env.BASE_URL;
+    const imagePath = `${base}images/gallery/${item.filename}`;
     
     return `
       <div class="gallery-card-wrapper" data-id="${item.id}">
